@@ -67,8 +67,8 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 - Trailing whitespace and missing or extra end-of-file newlines corrected
 ### Changed
 - Projects retargeted to .NET 11 with runtime-async enabled
-- Benchmarks run in-process instead of with SimpleJob as BenchmarkDotNet 0.15.8 does not support .NET 11
-- Benchmarks - Renamed the Bench benchmark project to Bench.Benchmark.Tests so the benchmark project naming check passes and the benchmarks are kept out of the main test run
+- Benchmarks run in-process instead of SimpleJob as BenchmarkDotNet 0.15.8 lacks .NET 11 support
+- Benchmarks - Renamed Bench project to Bench.Benchmark.Tests to pass naming check
 - SDK - Updated DotNet SDK to 11.0.100
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.36.0.15337
 - Dependencies - Updated xunit.analyzers to 2.3.0
@@ -126,7 +126,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.348] - 2026-09-09
 ### Fixed
-- Fixed xunit v3 AOT/non-AOT package mismatch causing CS0433 type collisions in Bench and Experiments test projects
+- Fixed xunit v3 AOT/non-AOT package mismatch causing CS0433 in Bench and Experiments
 ### Changed
 - Dependencies - Updated Nullable.Extended.Analyzer to 1.16.6891
 - Dependencies - Updated FunFair.Test.Source.Generator to 6.4.3.2685
@@ -183,7 +183,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.341] - 2026-07-02
 ### Fixed
-- Benchmark suite can now be executed; benchmark classes were previously abstract and could not be instantiated by BenchmarkDotNet
+- Benchmark suite can now run; benchmark classes were abstract and not instantiable
 ### Changed
 - Dependencies - Updated Microsoft.VisualStudio.Threading.Analyzers to 18.7.23
 - Dependencies - Updated FunFair.Test.Source.Generator to 6.3.1.2342
@@ -214,7 +214,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.336] - 2026-06-09
 ### Fixed
-- GitHub Actions on_new_pr workflow now correctly checks out repository before running local composite actions
+- on_new_pr workflow now checks out the repository before running local actions
 ### Changed
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.1.2035
 - Dependencies - Updated actions/checkout to 6.0.3
