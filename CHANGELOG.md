@@ -16,6 +16,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Changed
 - Dependencies - Updated Meziantou.Analyzer to 3.0.344
 - Dependencies - Updated Credfeto.Enumeration to 1.2.170.2667
+- Dependencies - Updated SonarAnalyzer.CSharp to 10.38.0.16364
 ### Deprecated
 ### Removed
 ### Deployment Changes
