@@ -14,8 +14,8 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
-- Dependencies - Updated Credfeto.Enumeration to 1.2.169.2661
 - Dependencies - Updated Meziantou.Analyzer to 3.0.344
+- Dependencies - Updated Credfeto.Enumeration to 1.2.170.2667
 ### Deprecated
 ### Removed
 ### Deployment Changes
