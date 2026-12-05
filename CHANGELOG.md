@@ -14,6 +14,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
+- Dependencies - Updated xunit.analyzers to 2.4.0
 ### Deprecated
 ### Removed
 ### Deployment Changes
