@@ -17,7 +17,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated Credfeto.Enumeration to 1.2.173.2738
 - Dependencies - Updated Microsoft.VisualStudio.Threading.Analyzers to 18.13.4
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.33.2891
-- Dependencies - Updated Meziantou.Analyzer to 3.0.353
+- Dependencies - Updated Meziantou.Analyzer to 3.0.354
 ### Deprecated
 ### Removed
 ### Deployment Changes
