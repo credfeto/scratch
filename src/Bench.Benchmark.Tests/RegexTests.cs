@@ -1,3 +1,4 @@
+using System.Threading.Tasks;
 using BenchmarkDotNet.Loggers;
 using BenchmarkDotNet.Reports;
 using FunFair.Test.Common;
@@ -11,9 +12,9 @@ public sealed class RegexTests : LoggingTestBase
         : base(output) { }
 
     [Fact]
-    public void Run_Benchmarks()
+    public async Task Run_BenchmarksAsync()
     {
-        (Summary _, AccumulationLogger logger) = Benchmark<Benchmarks.RegexBench>();
+        (Summary _, AccumulationLogger logger) = await BenchmarkAsync<Benchmarks.RegexBench>(this.CancellationToken());
 
         this.Output.WriteLine(logger.GetLog());
     }

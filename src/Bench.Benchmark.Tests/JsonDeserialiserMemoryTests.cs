@@ -1,3 +1,4 @@
+using System.Threading.Tasks;
 using Bench.Benchmark.Tests.Benchmarks;
 using BenchmarkDotNet.Loggers;
 using BenchmarkDotNet.Reports;
@@ -12,9 +13,11 @@ public sealed class JsonDeserialiserMemoryTests : LoggingTestBase
         : base(output) { }
 
     [Fact]
-    public void Run_Benchmarks()
+    public async Task Run_BenchmarksAsync()
     {
-        (Summary _, AccumulationLogger logger) = Benchmark<JsonDeserialiserMemoryBench>();
+        (Summary _, AccumulationLogger logger) = await BenchmarkAsync<JsonDeserialiserMemoryBench>(
+            this.CancellationToken()
+        );
 
         this.Output.WriteLine(logger.GetLog());
     }
