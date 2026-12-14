@@ -13,6 +13,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Security
 ### Added
 ### Fixed
+- Removed the unused all-contributors workflow flagged by zizmor
 ### Changed
 - Dependencies - Updated Microsoft.VisualStudio.Threading.Analyzers to 18.13.4
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.33.2891
