@@ -20,8 +20,8 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated FunFair.Test.Source.Generator to 6.4.8.3147
 - Dependencies - Updated FunFair.Test to 6.4.8.3147
 - Dependencies - Updated Credfeto.Enumeration to 1.2.175.2775
-- Dependencies - Updated Roslynator.Analyzers to 5.1.0
 - Dependencies - Updated Meziantou.Analyzer to 3.0.363
+- Dependencies - Updated Roslynator.Analyzers to 5.1.1
 ### Deprecated
 ### Removed
 ### Deployment Changes
